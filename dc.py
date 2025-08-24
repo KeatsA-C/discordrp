@@ -10,11 +10,11 @@ RPC.connect()
 
 # Details (just animating dots)
 details_list = [
-    "💻 Vibe coding again 🙃",
-    "💻 Vibe coding again 😵",
-    "💻 Vibe coding again 🤪",
-    "💻 Vibe coding again 😵‍💫",
-    "💻 Vibe coding again 🫠"
+    "💻 Vibe coding 🙃",
+    "💻 Vibe coding 😵",
+    "💻 Vibe coding 🤪",
+    "💻 Vibe coding 😵‍💫",
+    "💻 Vibe coding 🫠"
 ]
 
 # Base states with emojis
